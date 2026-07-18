@@ -1,3 +1,4 @@
+
 # PONG — Neon Edition
 
 A modern, polished recreation of the classic Pong game, built with **Python** and **Pygame**. Featuring a neon UI, procedural audio, AI opponents, particle effects, and a full menu system.
@@ -181,3 +182,7 @@ This project is open source under the **MIT License**.
 - Original **Pong** by Atari (1972)
 - Inspired by modern neon / synthwave game aesthetics
 - Built as a portfolio-quality demonstration of Python game development
+=======
+# Pong_game
+A modern Pong game built with Python and Pygame featuring single-player AI, multiplayer mode, smooth animations, particle effects, sound, customizable settings, score tracking, and a polished UI. Designed as a portfolio-ready desktop game project.
+>>>>>>> 142f5aef5cf1b3041564fb544edb297f62be2f01
