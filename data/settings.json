@@ -1,0 +1,8 @@
+{
+  "sound_on": true,
+  "music_on": true,
+  "fullscreen": false,
+  "fps": 240,
+  "winning_score": 5,
+  "difficulty": "easy"
+}
